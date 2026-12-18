@@ -175,7 +175,7 @@ def render_charts(data: Dict[str, Any], out_dir: str) -> None:
     ax.set_xlabel(c1["xlabel"])
     ax.set_title(c1["title"])
     ax.set_xlim(0, max(vals_base + vals_opt) * 1.2)
-    ax.grid(axis="x", linestyle="--", alpha=0.4)
+    # ax.grid(axis="x", linestyle="--", alpha=0.4)
     ax.legend(loc="lower right", frameon=True)
 
     for bar, v in zip(bars_base, vals_base):
@@ -206,7 +206,7 @@ def render_charts(data: Dict[str, Any], out_dir: str) -> None:
     ax1.set_ylabel(c2["ylabel_a_left"])
     ax1.set_ylim(0, max(comps) * 1.22)
     ax1.set_title(c2["title_a"])
-    ax1.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
+    # ax1.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
 
     for bar, c in zip(b1, comps):
         ax1.text(bar.get_x() + bar.get_width() / 2, c + 4, f"{c}", ha="center", va="bottom", fontsize=9, fontweight="bold")
@@ -244,7 +244,7 @@ def render_charts(data: Dict[str, Any], out_dir: str) -> None:
     ax2.set_ylabel(c2["ylabel_b"])
     ax2.set_ylim(0, max(crit_raw + [16]) + 4)
     ax2.set_title(c2["title_b"])
-    ax2.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
+    # ax2.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
     ax2.legend(loc="upper right", frameon=True)
 
     for i, (r_bar, a_bar, rv, av) in enumerate(zip(br_raw, br_rch, crit_raw, crit_reach)):
@@ -276,7 +276,7 @@ def render_charts(data: Dict[str, Any], out_dir: str) -> None:
     ax1.set_ylabel(c3["ylabel_a"])
     ax1.set_ylim(0, max(leg_chars) * 1.35)
     ax1.set_title(c3["title_a"])
-    ax1.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
+    # ax1.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
     ax1.legend(loc="upper right", frameon=True, fontsize=8.5)
 
     for bar, v in zip(p1, leg_chars):
@@ -295,7 +295,7 @@ def render_charts(data: Dict[str, Any], out_dir: str) -> None:
     ax2.set_xlabel(c3["xlabel_b"])
     ax2.set_xlim(0, max(counts) * 1.37)
     ax2.set_title(c3["title_b"])
-    ax2.grid(axis="x", linestyle="--", alpha=0.4, zorder=0)
+    # ax2.grid(axis="x", linestyle="--", alpha=0.4, zorder=0)
 
     for bar, c in zip(bars_fp, counts):
         pct = (c / sum(counts)) * 100.0

@@ -112,7 +112,7 @@ def render_charts(data: Dict[str, Any], out_dir: str) -> None:
     ax1.set_ylabel(c4["ylabel_a"])
     ax1.set_ylim(0, 122)
     # ax1.set_title(c4["title_a"])
-    ax1.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
+    # ax1.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
     ax1.legend(loc="lower left", frameon=True)
 
     for bars in (b1, b2, b3):
@@ -132,7 +132,7 @@ def render_charts(data: Dict[str, Any], out_dir: str) -> None:
     ax2.set_ylabel(c4["ylabel_b_left"], color="#1d4ed8")
     ax2.set_ylim(0, max([m + s for m, s in zip(lat_m, lat_s)] + [10]) * 1.35)
     # ax2.set_title(c4["title_b"])
-    ax2.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
+    # ax2.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
 
     for bar, m, s in zip(bars_lat, lat_m, lat_s):
         ax2.text(bar.get_x() + bar.get_width() / 2, m + s + 2.2, f"{m:.1f}s", ha="center", va="bottom", fontsize=8.5, fontweight="bold", color="#1e3a8a")
@@ -172,7 +172,7 @@ def render_charts(data: Dict[str, Any], out_dir: str) -> None:
     ax1.set_ylabel(c5["ylabel_a_left"])
     ax1.set_ylim(0, max(c_lat + [15]) * 1.42)
     ax1.set_title(c5["title_a"])
-    ax1.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
+    # ax1.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
 
     for bar, r in zip(bars_c, c_rows):
         v = r["latency_s"]
@@ -215,7 +215,7 @@ def render_charts(data: Dict[str, Any], out_dir: str) -> None:
     ax2.set_ylabel(c5["ylabel_b"])
     ax2.set_ylim(0, max(m_lat + [15]) * 1.35)
     ax2.set_title(c5["title_b"])
-    ax2.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
+    # ax2.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
 
     for bar, r in zip(bars_m, m_rows):
         v = r["latency_s"]

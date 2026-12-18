@@ -108,7 +108,7 @@ def render_charts(data: Dict[str, Any], out_dir: str) -> None:
     ax1.set_xlabel(c8["xlabel_a"])
     ax1.set_title(c8["title_a"])
     ax1.set_xlim(0, max(ci_vals + ing_vals + ai_vals) * 1.32)
-    ax1.grid(axis="x", linestyle="--", alpha=0.4, zorder=0)
+    # ax1.grid(axis="x", linestyle="--", alpha=0.4, zorder=0)
     ax1.legend(loc="lower right", frameon=True, fontsize=8.0)
 
     for idx, m in enumerate(selected_builds):
@@ -162,7 +162,7 @@ def render_charts(data: Dict[str, Any], out_dir: str) -> None:
     ax2.set_ylabel(c8["ylabel_b"])
     ax2.set_title(c8["title_b"])
     ax2.set_ylim(0, max(all_y) * 1.25)
-    ax2.grid(True, linestyle="--", alpha=0.4, zorder=0)
+    # ax2.grid(True, linestyle="--", alpha=0.4, zorder=0)
     ax2.legend(loc="upper left", frameon=True, fontsize=8.2)
 
     plt.tight_layout()
